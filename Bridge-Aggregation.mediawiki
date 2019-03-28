@@ -1,0 +1,7 @@
+  config system interface
+    edit "portchannel1"
+        set vdom "root"
+        set type aggregate
+        set member "portxx" "portyy"
+    next
+  end
