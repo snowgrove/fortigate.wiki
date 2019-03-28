@@ -4,6 +4,7 @@ https://kb.fortinet.com/kb/documentLink.do?externalID=FD43883
 Technical Note: How to use emac-vlan to share the same VLAN across multiple VDOMs
 
 
+
 config system interface
     edit "expo-e-global"
         set vdom "root"
