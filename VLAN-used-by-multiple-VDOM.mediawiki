@@ -5,7 +5,7 @@ Technical Note: How to use emac-vlan to share the same VLAN across multiple VDOM
 
 
 
-config system interface
+  config system interface
     edit "expo-e-global"
         set vdom "root"
         set interface "port11"
@@ -25,6 +25,6 @@ config system interface
         set type emac-vlan
         set interface "expo-e-global"
     next
-end
+  end
 
 
