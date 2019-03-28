@@ -1,0 +1,26 @@
+https://kb.fortinet.com/kb/documentLink.do?externalID=FD43883
+Technical Note: How to use emac-vlan to share the same VLAN across multiple VDOMs
+
+  config system interface
+    edit "isp-global"
+        set vdom "root"
+        set interface "port11"
+        set vlanid 899
+    next
+    edit "isp-prod"
+        set vdom "CUST-A"
+        set ip 192.168.0.1 255.255.255.248
+        set allowaccess ping
+        set type emac-vlan
+        set interface "isp-global"
+    next
+    edit "isp-wifi"
+        set vdom "CUST-B"
+        set ip 192.168.0.2 255.255.255.248
+        set allowaccess ping
+        set type emac-vlan
+        set interface "isp-global"
+    next
+  end
+
+
